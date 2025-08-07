@@ -1,0 +1,8 @@
+site_name: "test-deployment-nginx-1"
+site_description: 'Main documentation for Backstage features and framework APIs'
+# repo_url: https://github.com/justinmihigo/test-deployment-nginx-1
+# edit_uri: edit/main/docs
+# nav:
+#   - Home: index.md
+plugins:
+  - techdocs-core

@@ -1,0 +1,21 @@
+apiVersion: apps/v1 
+kind: Deployment
+metadata:
+  name: test-deployment-nginx-1
+  namespace: default
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: test-deployment-nginx-1
+  template:
+    metadata:
+      labels:
+        app: test-deployment-nginx-1
+    spec:
+      containers:  
+        - name: test-deployment-nginx-1
+          image: nginx
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 80

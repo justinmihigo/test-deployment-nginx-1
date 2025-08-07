@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "test-deployment-nginx-1"
+  annotations:
+    argocd/app-name: test-deployment-nginx-1
+    backstage.io/techdocs-ref: url:https://github.com/justinmihigo/test-deployment-nginx-1
+    backstage.io/managed-by-location: url:https://github.com/justinmihigo/test-deployment-nginx-1
+    github.com/project-slug: justinmihigo/test-deployment-nginx-1
+spec:
+  type: service
+  owner: user:justinmihigo
+  lifecycle: experimental
